@@ -27,6 +27,59 @@ a {
 	font-weight: bold;
 }
 
+.TextMessage_OfflineLink {
+	color: #d3869b;
+}
+
+.TextMessage_ClientConnected,
+.TextMessage_ClientJoined,
+.TextMessage_ChannelCreated,
+.TextMessage_Connected {
+	color: #b8bb26;
+}
+
+.TextMessage_ClientDisconnected,
+.TextMessage_ClientLeft,
+.TextMessage_ChannelDeleted,
+.TextMessage_Disconnected,
+.TextMessage_BeginHistory,
+.TextMessage_EndHistory {
+	color: #a89984;
+}
+
+.TextMessage_Poke,
+.TextMessage_HostMessage,
+.TextMessage_TalkPowerRequested,
+.TextMessage_TalkPowerAssigned {
+	color: #fe8019;
+}
+
+.TextMessage_Welcome,
+.TextMessage_ChannelMoved,
+.TextMessage_ServerEdited {
+	color: #8ec07c;
+}
+
+.Highlight {
+	color: #fabd2f;
+}
+
+.Important {
+	color: #fb4934;
+}
+
+.Active {
+	color: #b8bb26;
+}
+
+.Inactive {
+	color: #a89984;
+}
+
+.InfoFrame_Title {
+	color: #fbf1c7;
+}
+
 .TextMessage_UserLink,
 .TextMessage_ChannelLink,
 .TextMessage_ServerLink {
