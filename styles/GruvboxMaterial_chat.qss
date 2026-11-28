@@ -1,0 +1,43 @@
+/*
+ * Gruvbox Material chat stylesheet for TeamSpeak 3
+ * Copyright (C) 2026 Mahdi Akrami. SPDX-License-Identifier: AGPL-3.0-only
+ */
+
+body {
+	color: #ebdbb2;
+	background-color: #1d2021;
+}
+
+p {
+	padding: 0px;
+	margin: 0px;
+}
+
+a {
+	color: #fabd2f;
+	text-decoration: underline;
+}
+
+.TextMessage_Text {
+	color: #ebdbb2;
+}
+
+.TextMessage_Time {
+	color: #a89984;
+	font-weight: bold;
+}
+
+.TextMessage_UserLink,
+.TextMessage_ChannelLink,
+.TextMessage_ServerLink {
+	color: #fe8019;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+.TextMessage_ClientDropped .TextMessage_Text,
+.TextMessage_ClientKicked .TextMessage_Text,
+.TextMessage_ClientBanned .TextMessage_Text,
+.TextMessage_ServerError .TextMessage_Text {
+	color: #fb4934;
+}
