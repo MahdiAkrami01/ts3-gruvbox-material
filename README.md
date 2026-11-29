@@ -32,6 +32,9 @@ flatpak run --command=/app/extra/package_inst com.teamspeak.TeamSpeak3 \
 Restart TeamSpeak and pick **Gruvbox Material** under
 Options → Appearance → Theme.
 
+Emoji need a colour emoji font. The Flatpak runtime already has one; on a
+normal install you may need `noto-color-emoji-fonts`.
+
 ## Building
 
 ```bash

@@ -3,6 +3,7 @@
  */
 
 body {
+	font-family: "DejaVu Sans", "Gruvbox Emoji", sans-serif;
 	color: #ebdbb2;
 	background-color: #1d2021;
 }
