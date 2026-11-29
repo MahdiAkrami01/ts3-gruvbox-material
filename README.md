@@ -47,7 +47,3 @@ The colours come from gruvbox-material by sainnhe. I first saw this palette in
 Thanks to its author.
 
 Not affiliated with TeamSpeak Systems.
-
-## License
-
-AGPL-3.0. See [LICENSE](LICENSE.txt).

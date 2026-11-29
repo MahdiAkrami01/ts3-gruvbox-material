@@ -7,13 +7,12 @@
  *   fg  #ebdbb2   bright #fbf1c7 dim #bdae93 muted #a89984
  *   yellow #fabd2f  orange #fe8019  green #b8bb26  blue #83a598  red #fb4934
  *
-  * QPalette::Link = #fabd2f;
+ * QPalette::Link = #fabd2f;
  * QPalette::LinkVisited = #d3869b;
  * CustomColor::ClientFriend    = #b8bb26;
  * CustomColor::ClientBlocked   = #fb4934;
  * CustomColor::ClientRecording = #d3869b;
  *
- * Copyright (C) 2026 Mahdi Akrami. SPDX-License-Identifier: AGPL-3.0-only
  */
 
 * {
