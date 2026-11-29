@@ -104,6 +104,20 @@ QToolButton:pressed, QToolButton:checked {
 	background: #504945;
 	border-color: #665c54;
 }
+QToolButton[popupMode="1"], QToolButton[popupMode="2"] {
+	padding-right: 16px;
+}
+QToolButton::menu-button {
+	background: transparent;
+	border: none;
+	border-left: 1px solid #3c3836;
+	border-top-right-radius: 3px;
+	border-bottom-right-radius: 3px;
+	width: 14px;
+}
+QToolButton::menu-button:hover, QToolButton::menu-button:pressed {
+	background: #504945;
+}
 ImprovedToolBar QSlider { min-width: 125px; }
 
 /* Server tabs */
